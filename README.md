@@ -60,7 +60,6 @@ Outils      Git · GitHub · Supabase · VS Code
 - Sécurisation : authentification, autorisation,
   protection des endpoints API
 - Publication sur App Store (iOS) et Google Play (Android)
-- 🔗 [App Store](REPLACE_WITH_APPSTORE_LINK) · [Google Play](REPLACE_WITH_GOOGLEPLAY_LINK)
 
 ---
 
@@ -83,12 +82,6 @@ Outils      Git · GitHub · Supabase · VS Code
 
 **Baccalauréat — Sciences Physiques et Chimie**  
 Groupe Scolaire Wahat Ezzaitoune, Marrakech — 2018
-
----
-
-## 📊 GitHub Stats
-
-![Khalil's GitHub stats](https://github-readme-stats.vercel.app/api?username=khalilaln1&show_icons=true&theme=default&hide_border=true)
 
 ---
 
