@@ -1,54 +1,101 @@
-<!-- ===== HEADER BANNER ===== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Khalil%20Alouane&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Solo%20founder%20%C2%B7%20Building%20KickPlayer%20%F0%9F%87%B2%F0%9F%87%A6&descSize=18&descAlignY=58" width="100%" />
-</p>
+# Khalil Alouane — Ingénieur Informatique
 
-<!-- ===== TYPING SUBTITLE ===== -->
-<p align="center">
-  <a href="https://github.com/khalilaln1">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+products+end-to-end;Mobile+%C2%B7+Backend+%C2%B7+AI+agents;Turning+ideas+into+real+apps" alt="Typing SVG" />
-  </a>
-</p>
+🎯 **ServiceNow System Administrator | CSA Certified**  
+📍 Marrakech, Maroc  
+📧 khalilalouanekp@gmail.com  
+🔗 [LinkedIn](https://www.linkedin.com/in/khalilalouane)
 
-<!-- ===== TECH STACK ===== -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI%20Agents-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-</p>
+---
 
-<br/>
+## À propos
 
-<!-- ===== FEATURED ===== -->
-<h3 align="center">📌 Featured</h3>
-<p align="center">
-  <a href="https://github.com/khalilaln1/querigram">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=khalilaln1&repo=querigram&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  </a>
-</p>
+Ingénieur d'État en Informatique — option MIAGE (EMSI Marrakech, 2023),
+spécialisé en administration ServiceNow et développement Backend & IA.
 
-<br/>
+Certifié **ServiceNow Certified System Administrator (CSA)**, avec une
+expérience pratique en configuration ITSM, automatisation des processus,
+gestion de la sécurité plateforme et migration de configurations entre
+instances. Certification **CAD en préparation** (prévu Septembre 2026).
 
-<!-- ===== GITHUB STATS ===== -->
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=khalilaln1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" height="170" />
-  <img src="https://github-readme-streak-stats.demolab.com/?user=khalilaln1&theme=tokyonight&hide_border=true&background=0d1117" height="170" />
-</p>
+Contributeur technique sur **KickPlayer** — application mobile IA de
+découverte de talent football publiée sur App Store et Google Play,
+avec une contribution majeure sur le backend, l'IA, la base de données,
+le déploiement et la sécurisation de l'application.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khalilaln1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" height="150" />
-</p>
+---
 
-<!-- ===== TROPHIES ===== -->
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=khalilaln1&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" />
-</p>
+## 🟢 ServiceNow
 
-<!-- ===== FOOTER ===== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
-</p>
+```
+Administration ITSM        Business Rules         UI Policies
+Client Scripts             Data Policies          ACLs & Sécurité
+Roles, Groups & Users      Flow Designer          Service Catalog
+Update Sets                Import Sets            Transform Maps
+SLAs & Notifications       Reporting & Dashboards
+```
+
+## 🛠️ Stack technique
+
+```
+Backend     Python · FastAPI · PostgreSQL · Docker · REST APIs
+IA          OpenAI · Gemini · YOLO · Google Pose Detection
+Outils      Git · GitHub · Supabase · VS Code
+```
+
+---
+
+## 📌 Projets
+
+### KickPlayer — Contributeur Backend & IA
+> Application mobile IA de découverte de talent football
+
+- Développement et sécurisation du backend complet
+  (Python, FastAPI, PostgreSQL, Docker)
+- Intégration IA : analyse de mouvement (YOLO,
+  Google Pose Detection), traitement LLM
+  (OpenAI, Gemini)
+- Conception et optimisation de la base de données
+  (PostgreSQL, modélisation, SQL avancé)
+- Déploiement backend sur infrastructure cloud
+- Sécurisation : authentification, autorisation,
+  protection des endpoints API
+- Publication sur App Store (iOS) et Google Play (Android)
+- 🔗 [App Store](REPLACE_WITH_APPSTORE_LINK) · [Google Play](REPLACE_WITH_GOOGLEPLAY_LINK)
+
+---
+
+## 📜 Certifications
+
+| Certification | Organisme | Statut |
+|---|---|---|
+| ServiceNow CSA | ServiceNow University | ✅ Obtenu |
+| ServiceNow CAD | ServiceNow University | 🔄 En cours — Sept. 2026 |
+| Python for Data Science & Backend Development | Harvard Online | ✅ Obtenu |
+| Practical AI & ML Foundations | OpenAI | ✅ Obtenu |
+
+---
+
+## 🎓 Formation
+
+**Diplôme d'Ingénieur en Informatique — option MIAGE**  
+École Marocaine des Sciences de l'Ingénieur (EMSI), Marrakech  
+2019 – 2023
+
+**Baccalauréat — Sciences Physiques et Chimie**  
+Groupe Scolaire Wahat Ezzaitoune, Marrakech — 2018
+
+---
+
+## 📊 GitHub Stats
+
+![Khalil's GitHub stats](https://github-readme-stats.vercel.app/api?username=khalilaln1&show_icons=true&theme=default&hide_border=true)
+
+---
+
+## 🌍 Langues
+
+🇲🇦 Arabe — natif &nbsp;|&nbsp; 🇫🇷 Français — courant &nbsp;|&nbsp; 🇬🇧 Anglais — courant
+
+---
+
+*Ouvert aux opportunités ServiceNow — nearshore Maroc/Europe*
