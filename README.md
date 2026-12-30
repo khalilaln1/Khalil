@@ -1,6 +1,6 @@
 <a href="mailto:khalilalouanekp@gmail.com"><img src="banner.svg" alt="Developer record: Khalil Alouane, ServiceNow Developer, CSA and CAD certified, Marrakech, available now, remote or on site" width="100%"></a>
 
-**[LinkedIn](https://www.linkedin.com/in/khalilalouane)** | **[Email me](mailto:khalilalouanekp@gmail.com)** | **[Try my app](https://onlyflows.tech/content/ai-equipment-assistant-gemini-in-a-scoped-app)**
+**[LinkedIn](https://www.linkedin.com/in/khalilalouane)** | **[Email me](mailto:khalilalouanekp@gmail.com)** | **[See my app](https://github.com/khalilaln1/equipment-hub)** | **[Try it free](https://onlyflows.tech/content/ai-equipment-assistant-gemini-in-a-scoped-app)**
 
 ## The human behind the record
 
@@ -20,14 +20,16 @@ Now I'm looking for a team that needs someone to listen to a problem, build the 
 
 Someone needs a laptop. They ask, they get it, they bring it back, and nobody has to chase it in a spreadsheet. I built this scoped application on my own instance, from an empty page to version 1.0.1.
 
-<img src="flow.svg" alt="Equipment Hub in five steps: request, check, loan, return, notify. Built with 6 Business Rules, 4 Script Includes, 17 ACLs, 2 flows and 1 REST API" width="100%">
+<a href="https://github.com/khalilaln1/equipment-hub"><img src="flow.svg" alt="Equipment Hub in five steps: request, check, loan, return, notify. Built with 6 Business Rules, 4 Script Includes, 17 ACLs, 2 flows and 1 REST API" width="100%"></a>
 
 - **Rules nobody can skip.** Data Policies protect the forms, the imports and the API calls.
 - **Everyone sees only what they should.** 3 roles, with access down to a single row or field.
 - **Open to other systems.** A Scripted REST API, tested from Postman with its own integration user.
 - **It understands people.** Write "I need a laptop, urgent" and the AI assistant prepares the request. Nothing is created until you confirm.
 
-A ServiceNow Certified Technical Architect commented on my LinkedIn post about it, and I promised to share the app. So I did: **[it's free on OnlyFlows](https://onlyflows.tech/content/ai-equipment-assistant-gemini-in-a-scoped-app)**. The full code, with the API and the assistant, is **[here on GitHub](https://github.com/khalilaln1/equipment-hub)**.
+A ServiceNow Certified Technical Architect commented on my LinkedIn post about it, and I promised to share the app. So I did: **[it's free on OnlyFlows](https://onlyflows.tech/content/ai-equipment-assistant-gemini-in-a-scoped-app)**.
+
+**[Open the Equipment Hub repository](https://github.com/khalilaln1/equipment-hub)**: the life of one laptop, step by step, with the full code behind it.
 
 ## The bug that taught me the most
 
