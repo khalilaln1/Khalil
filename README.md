@@ -1,94 +1,86 @@
-# Khalil Alouane — Ingénieur Informatique
+<a href="mailto:khalilalouanekp@gmail.com"><img src="banner.svg" alt="Developer record: Khalil Alouane, ServiceNow Developer, CSA and CAD certified, Marrakech, available now, remote or on site" width="100%"></a>
 
-🎯 **ServiceNow System Administrator | CSA Certified**  
-📍 Marrakech, Maroc  
-📧 khalilalouanekp@gmail.com  
-🔗 [LinkedIn](https://www.linkedin.com/in/khalilalouane)
+**[LinkedIn](https://www.linkedin.com/in/khalilalouane)** | **[Email me](mailto:khalilalouanekp@gmail.com)** | **[Try my app](https://onlyflows.tech/content/ai-equipment-assistant-gemini-in-a-scoped-app)**
 
----
+## The human behind the record
 
-## À propos
+I'm Khalil, a computer engineer from Marrakech, and I build applications on ServiceNow.
 
-Ingénieur d'État en Informatique — option MIAGE (EMSI Marrakech, 2023),
-spécialisé en administration ServiceNow et développement Backend & IA.
+Before that, I helped build an HR system that calculates the wages of 70 people. A mistake in my code meant someone was paid wrong at the end of the month. That changed the way I work: I test before I deliver, and I think about the person on the other side of the screen.
 
-Certifié **ServiceNow Certified System Administrator (CSA)**, avec une
-expérience pratique en configuration ITSM, automatisation des processus,
-gestion de la sécurité plateforme et migration de configurations entre
-instances. Certification **CAD en préparation** (prévu Septembre 2026).
+Now I'm looking for a team that needs someone to listen to a problem, build the solution and stand behind it.
 
-Contributeur technique sur **KickPlayer** — application mobile IA de
-découverte de talent football publiée sur App Store et Google Play,
-avec une contribution majeure sur le backend, l'IA, la base de données,
-le déploiement et la sécurisation de l'application.
+## Equipment Hub
 
----
+Someone needs a laptop. They ask, they get it, they bring it back, and nobody has to chase it in a spreadsheet. I built this scoped application on my own instance, from an empty page to version 1.0.1.
 
-## 🟢 ServiceNow
+<img src="flow.svg" alt="Equipment Hub in five steps: request, check, loan, return, notify. Built with 6 Business Rules, 4 Script Includes, 17 ACLs, 2 flows and 1 REST API" width="100%">
 
+- **Rules nobody can skip.** Data Policies protect the forms, the imports and the API calls.
+- **Everyone sees only what they should.** 3 roles, with access down to a single row or field.
+- **Open to other systems.** A Scripted REST API, tested from Postman with its own integration user.
+- **It understands people.** Write "I need a laptop, urgent" and the AI assistant prepares the request. Nothing is created until you confirm.
+
+A ServiceNow Certified Technical Architect commented on my LinkedIn post about it, and I promised to share the app. So I did: **[it's free on OnlyFlows](https://onlyflows.tech/content/ai-equipment-assistant-gemini-in-a-scoped-app)**. An earlier version of the code, before the API and the assistant, is **[here on GitHub](https://github.com/khalilaln1/equipment-hub)**.
+
+## The bug that taught me the most
+
+| Problem | State: resolved |
+|---|---|
+| **What I saw** | My API answered `201 Created`, but nothing was created |
+| **Why** | A Data Policy refused the record in silence, and my script never checked the result |
+| **The fix** | The script checks every insert, and the caller gets a `400` with the exact reason |
+| **What I keep** | A success message is a promise. I check it before I send it |
+
+## Activity
+
+| When | What happened |
+|---|---|
+| **Dec&nbsp;2026** | Passed the **Certified Application Developer (CAD)** |
+| **Oct&nbsp;2026** | Started Equipment Hub |
+| **2026** | Passed the **Certified System Administrator (CSA)**, plus the Flow Designer and IntegrationHub micro-certifications |
+| **Mar&nbsp;2026** | Started building on ServiceNow |
+| **Mar&nbsp;2025** | Joined **RM Prestation**: wages and attendance for 70 employees, inventory, SQL dashboards |
+| **Dec&nbsp;2023** | Joined **KickPlayer**, an American startup: backend and AI for a football app on the App Store and Google Play |
+| **2023** | Engineering degree in Computer Science, MIAGE track, EMSI Marrakech |
+
+## Toolbox
+
+**ServiceNow:** Business Rules, Script Includes, Client Scripts, GlideRecord, GlideAjax, UI Policies, ACLs, Service Catalog, Update Sets
+
+**Automation and integration:** Flow Designer, Scripted REST API, RESTMessageV2, Import Sets, Transform Maps
+
+**ITSM:** incidents, problems, changes, requests, SLAs, dashboards
+
+**Beyond ServiceNow:** JavaScript, Python, FastAPI, SQL, PostgreSQL, Docker, Git
+
+I also build things out of curiosity: **[an AI that watches football training videos](https://github.com/khalilaln1/Football-Ai-Analysis)**, **[a bot that lets you talk to your database](https://github.com/khalilaln1/querigram)** and **[a travel planner API](https://github.com/khalilaln1/Ai-Agent-Traveling-Planner)**.
+
+## Looking for someone like me?
+
+```javascript
+var dev = new GlideRecord('developer');
+dev.addQuery('certifications', 'CSA, CAD');
+dev.addQuery('languages', 'English, French, Arabic');
+dev.addQuery('tests_before_delivery', true);
+dev.addQuery('state', 'available');
+dev.query();
+
+if (dev.next()) {
+    gs.info(dev.getValue('name')); // Khalil Alouane
+}
 ```
-Administration ITSM        Business Rules         UI Policies
-Client Scripts             Data Policies          ACLs & Sécurité
-Roles, Groups & Users      Flow Designer          Service Catalog
-Update Sets                Import Sets            Transform Maps
-SLAs & Notifications       Reporting & Dashboards
-```
 
-## 🛠️ Stack technique
+One record found. Give me twenty minutes and I'll show you Equipment Hub live: **[khalilalouanekp@gmail.com](mailto:khalilalouanekp@gmail.com)**
 
-```
-Backend     Python · FastAPI · PostgreSQL · Docker · REST APIs
-IA          OpenAI · Gemini · YOLO · Google Pose Detection
-Outils      Git · GitHub · Supabase · VS Code
-```
+<details>
+<summary><b>En français</b></summary>
+<br>
 
----
+Je suis Khalil, ingénieur informatique à Marrakech et développeur ServiceNow certifié **CSA** et **CAD**.
 
-## 📌 Projets
+J'ai créé Equipment Hub, une application qui gère le matériel d'une entreprise, de la demande au retour : règles métier, droits d'accès, flows, API REST et assistant IA. Avant, j'ai participé à un système RH qui calcule la paie de 70 personnes. J'y ai appris à tester avant de livrer.
 
-### KickPlayer — Contributeur Backend & IA
-> Application mobile IA de découverte de talent football
+Je suis disponible immédiatement, à distance ou sur site. **[Écrivez-moi](mailto:khalilalouanekp@gmail.com)**, je vous montre l'application en vingt minutes.
 
-- Développement et sécurisation du backend complet
-  (Python, FastAPI, PostgreSQL, Docker)
-- Intégration IA : analyse de mouvement (YOLO,
-  Google Pose Detection), traitement LLM
-  (OpenAI, Gemini)
-- Conception et optimisation de la base de données
-  (PostgreSQL, modélisation, SQL avancé)
-- Déploiement backend sur infrastructure cloud
-- Sécurisation : authentification, autorisation,
-  protection des endpoints API
-- Publication sur App Store (iOS) et Google Play (Android)
-
----
-
-## 📜 Certifications
-
-| Certification | Organisme | Statut |
-|---|---|---|
-| ServiceNow CSA | ServiceNow University | ✅ Obtenu |
-| ServiceNow CAD | ServiceNow University | 🔄 En cours — Sept. 2026 |
-| Python for Data Science & Backend Development | Harvard Online | ✅ Obtenu |
-| Practical AI & ML Foundations | OpenAI | ✅ Obtenu |
-
----
-
-## 🎓 Formation
-
-**Diplôme d'Ingénieur en Informatique — option MIAGE**  
-École Marocaine des Sciences de l'Ingénieur (EMSI), Marrakech  
-2019 – 2023
-
-**Baccalauréat — Sciences Physiques et Chimie**  
-Groupe Scolaire Wahat Ezzaitoune, Marrakech — 2018
-
----
-
-## 🌍 Langues
-
-🇲🇦 Arabe — natif &nbsp;|&nbsp; 🇫🇷 Français — courant &nbsp;|&nbsp; 🇬🇧 Anglais — courant
-
----
-
-*Ouvert aux opportunités ServiceNow — nearshore Maroc/Europe*
+</details>
