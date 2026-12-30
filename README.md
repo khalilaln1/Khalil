@@ -27,7 +27,7 @@ Someone needs a laptop. They ask, they get it, they bring it back, and nobody ha
 - **Open to other systems.** A Scripted REST API, tested from Postman with its own integration user.
 - **It understands people.** Write "I need a laptop, urgent" and the AI assistant prepares the request. Nothing is created until you confirm.
 
-A ServiceNow Certified Technical Architect commented on my LinkedIn post about it, and I promised to share the app. So I did: **[it's free on OnlyFlows](https://onlyflows.tech/content/ai-equipment-assistant-gemini-in-a-scoped-app)**. An earlier version of the code, before the API and the assistant, is **[here on GitHub](https://github.com/khalilaln1/equipment-hub)**.
+A ServiceNow Certified Technical Architect commented on my LinkedIn post about it, and I promised to share the app. So I did: **[it's free on OnlyFlows](https://onlyflows.tech/content/ai-equipment-assistant-gemini-in-a-scoped-app)**. The full code, with the API and the assistant, is **[here on GitHub](https://github.com/khalilaln1/equipment-hub)**.
 
 ## The bug that taught me the most
 
