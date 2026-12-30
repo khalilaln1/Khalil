@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1130" role="img" aria-label="A flow in the style of Flow Designer. Trigger: you are looking for someone. If certified CSA and CAD, and builds apps, flows and REST APIs, and tests before delivery, and speaks English and French, and is available now. Then look up the record: Khalil Alouane. Then send me a message. Else, message me anyway.">
+<style>
+@keyframes m{0%{transform:translateY(0);opacity:0}5%{opacity:1}95%{opacity:1}100%{transform:translateY(860px);opacity:0}}
+@keyframes p{0%,100%{opacity:1}50%{opacity:.3}}
+.dot{animation:m 8s linear infinite}.pulse{animation:p 2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.dot{animation:none;opacity:0}.pulse{animation:none}}
+</style>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1200" height="1130" rx="18" fill="#0f2b3d"/>
+<path d="M0 18a18 18 0 0 1 18-18H1182a18 18 0 0 1 18 18V96H0Z" fill="#0a2130"/>
+<text x="40" y="60" font-size="32" fill="#ffffff" font-weight="700" text-anchor="start">Flow: Find the right developer</text>
+<circle class="pulse" cx="1052" cy="49" r="8" fill="#6fd35a"/>
+<text x="1070" y="57" font-size="23" fill="#6fd35a" font-weight="600" text-anchor="start">Active</text>
+<line x1="66" y1="180" x2="66" y2="1040" stroke="#2f566e" stroke-width="5"/>
+<circle class="dot" cx="66" cy="180" r="11" fill="#6fd35a"/>
+<text x="116" y="142" font-size="20" fill="#6fd35a" font-weight="700" text-anchor="start">TRIGGER</text>
+<rect x="116" y="156" width="1044" height="86" rx="12" fill="#173a50" stroke="#2f566e" stroke-width="2"/>
+<circle cx="66" cy="199" r="26" fill="#6fd35a"/><path d="M70 181l-15 21h10l-3 16 15-21h-10z" fill="#0a2130"/>
+<text x="140" y="192" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">You are looking for someone</text>
+<text x="140" y="224" font-size="21" fill="#c6d3dc" font-weight="400" text-anchor="start">Runs when your team has more ideas than hands</text>
+<rect x="1000" y="180" width="132" height="38" rx="19" fill="#0a2130" stroke="#6fd35a" stroke-width="2"/><text x="1066" y="206" font-size="20" fill="#6fd35a" font-weight="600" text-anchor="middle">Complete</text>
+<text x="116" y="290" font-size="20" fill="#6fd35a" font-weight="700" text-anchor="start">ACTIONS</text>
+<rect x="116" y="304" width="1044" height="420" rx="12" fill="#173a50" stroke="#2f566e" stroke-width="2"/>
+<circle cx="66" cy="344" r="26" fill="#0f2b3d" stroke="#6fd35a" stroke-width="3"/><text x="66" y="353" font-size="25" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="140" y="352" font-size="28" fill="#6fd35a" font-weight="700" text-anchor="start">If</text>
+<text x="172" y="352" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">the person matches every condition</text>
+<rect x="1000" y="324" width="132" height="38" rx="19" fill="#0a2130" stroke="#6fd35a" stroke-width="2"/><text x="1066" y="350" font-size="20" fill="#6fd35a" font-weight="600" text-anchor="middle">Complete</text>
+<rect x="222" y="384" width="284" height="52" rx="8" fill="#0a2130" stroke="#2f566e" stroke-width="2"/>
+<text x="238" y="418" font-size="22" fill="#ffffff" font-weight="600" text-anchor="start">Certifications</text>
+<rect x="518" y="384" width="128" height="52" rx="8" fill="#0a2130" stroke="#2f566e" stroke-width="2"/>
+<text x="534" y="418" font-size="22" fill="#c6d3dc" font-weight="400" text-anchor="start">contains</text>
+<rect x="658" y="384" width="474" height="52" rx="8" fill="#0a2130" stroke="#2f566e" stroke-width="2"/>
+<text x="674" y="418" font-size="22" fill="#ffffff" font-weight="600" text-anchor="start">CSA and CAD</text>
+<rect x="140" y="456" width="66" height="40" rx="8" fill="#6fd35a"/>
+<text x="173" y="484" font-size="21" fill="#0a2130" font-weight="700" text-anchor="middle">and</text>
+<rect x="222" y="450" width="284" height="52" rx="8" fill="#0a2130" stroke="#2f566e" stroke-width="2"/>
+<text x="238" y="484" font-size="22" fill="#ffffff" font-weight="600" text-anchor="start">Can build</text>
+<rect x="518" y="450" width="128" height="52" rx="8" fill="#0a2130" stroke="#2f566e" stroke-width="2"/>
+<text x="534" y="484" font-size="22" fill="#c6d3dc" font-weight="400" text-anchor="start">contains</text>
+<rect x="658" y="450" width="474" height="52" rx="8" fill="#0a2130" stroke="#2f566e" stroke-width="2"/>
+<text x="674" y="484" font-size="22" fill="#ffffff" font-weight="600" text-anchor="start">Apps, flows and REST APIs</text>
+<rect x="140" y="522" width="66" height="40" rx="8" fill="#6fd35a"/>
+<text x="173" y="550" font-size="21" fill="#0a2130" font-weight="700" text-anchor="middle">and</text>
+<rect x="222" y="516" width="284" height="52" rx="8" fill="#0a2130" stroke="#2f566e" stroke-width="2"/>
+<text x="238" y="550" font-size="22" fill="#ffffff" font-weight="600" text-anchor="start">Tests before delivery</text>
+<rect x="518" y="516" width="128" height="52" rx="8" fill="#0a2130" stroke="#2f566e" stroke-width="2"/>
+<text x="534" y="550" font-size="22" fill="#c6d3dc" font-weight="400" text-anchor="start">is</text>
+<rect x="658" y="516" width="474" height="52" rx="8" fill="#0a2130" stroke="#2f566e" stroke-width="2"/>
+<text x="674" y="550" font-size="22" fill="#ffffff" font-weight="600" text-anchor="start">true</text>
+<rect x="140" y="588" width="66" height="40" rx="8" fill="#6fd35a"/>
+<text x="173" y="616" font-size="21" fill="#0a2130" font-weight="700" text-anchor="middle">and</text>
+<rect x="222" y="582" width="284" height="52" rx="8" fill="#0a2130" stroke="#2f566e" stroke-width="2"/>
+<text x="238" y="616" font-size="22" fill="#ffffff" font-weight="600" text-anchor="start">Speaks</text>
+<rect x="518" y="582" width="128" height="52" rx="8" fill="#0a2130" stroke="#2f566e" stroke-width="2"/>
+<text x="534" y="616" font-size="22" fill="#c6d3dc" font-weight="400" text-anchor="start">contains</text>
+<rect x="658" y="582" width="474" height="52" rx="8" fill="#0a2130" stroke="#2f566e" stroke-width="2"/>
+<text x="674" y="616" font-size="22" fill="#ffffff" font-weight="600" text-anchor="start">English and French</text>
+<rect x="140" y="654" width="66" height="40" rx="8" fill="#6fd35a"/>
+<text x="173" y="682" font-size="21" fill="#0a2130" font-weight="700" text-anchor="middle">and</text>
+<rect x="222" y="648" width="284" height="52" rx="8" fill="#0a2130" stroke="#2f566e" stroke-width="2"/>
+<text x="238" y="682" font-size="22" fill="#ffffff" font-weight="600" text-anchor="start">State</text>
+<rect x="518" y="648" width="128" height="52" rx="8" fill="#0a2130" stroke="#2f566e" stroke-width="2"/>
+<text x="534" y="682" font-size="22" fill="#c6d3dc" font-weight="400" text-anchor="start">is</text>
+<rect x="658" y="648" width="474" height="52" rx="8" fill="#0a2130" stroke="#2f566e" stroke-width="2"/>
+<text x="674" y="682" font-size="22" fill="#ffffff" font-weight="600" text-anchor="start">Available now</text>
+<path d="M66 790H130" stroke="#2f566e" stroke-width="5"/>
+<path d="M66 906H130" stroke="#2f566e" stroke-width="5"/>
+<rect x="196" y="748" width="964" height="86" rx="12" fill="#173a50" stroke="#6fd35a" stroke-width="2"/>
+<circle cx="156" cy="791" r="26" fill="#6fd35a" stroke="#6fd35a" stroke-width="3"/><text x="156" y="800" font-size="25" fill="#0a2130" font-weight="700" text-anchor="middle">2</text>
+<text x="220" y="784" font-size="26" fill="#6fd35a" font-weight="700" text-anchor="start">Then</text>
+<text x="290" y="784" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">look up the developer record</text>
+<text x="220" y="816" font-size="22" fill="#ffffff" font-weight="600" text-anchor="start">1 record found: Khalil Alouane</text>
+<rect x="1000" y="772" width="132" height="38" rx="19" fill="#0a2130" stroke="#6fd35a" stroke-width="2"/><text x="1066" y="798" font-size="20" fill="#6fd35a" font-weight="600" text-anchor="middle">Complete</text>
+<rect x="196" y="864" width="964" height="86" rx="12" fill="#173a50" stroke="#6fd35a" stroke-width="2"/>
+<circle cx="156" cy="907" r="26" fill="#6fd35a" stroke="#6fd35a" stroke-width="3"/><text x="156" y="916" font-size="25" fill="#0a2130" font-weight="700" text-anchor="middle">3</text>
+<text x="220" y="900" font-size="26" fill="#6fd35a" font-weight="700" text-anchor="start">Then</text>
+<text x="290" y="900" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">send me a message</text>
+<text x="220" y="932" font-size="21" fill="#c6d3dc" font-weight="400" text-anchor="start">I answer, and show you Equipment Hub live in twenty minutes</text>
+<rect x="984" y="884" width="152" height="46" rx="8" fill="#6fd35a"/>
+<text x="1060" y="915" font-size="22" fill="#0a2130" font-weight="700" text-anchor="middle">Message me</text>
+<rect x="116" y="992" width="1044" height="86" rx="12" fill="#173a50" stroke="#2f566e" stroke-width="2"/>
+<circle cx="66" cy="1035" r="26" fill="#0f2b3d" stroke="#6fd35a" stroke-width="3"/><text x="66" y="1044" font-size="25" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<text x="140" y="1028" font-size="26" fill="#6fd35a" font-weight="700" text-anchor="start">Else</text>
+<text x="202" y="1028" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">message me anyway</text>
+<text x="140" y="1060" font-size="21" fill="#c6d3dc" font-weight="400" text-anchor="start">Good conversations rarely match every condition</text>
+</g></svg>

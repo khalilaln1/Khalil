@@ -10,6 +10,12 @@ Before that, I helped build an HR system that calculates the wages of 70 people.
 
 Now I'm looking for a team that needs someone to listen to a problem, build the solution and stand behind it.
 
+## Looking for someone?
+
+<a href="mailto:khalilalouanekp@gmail.com"><img src="hire.svg" alt="A flow in the style of Flow Designer. Trigger: you are looking for someone. If certified CSA and CAD, and builds apps, flows and REST APIs, and tests before delivery, and speaks English and French, and is available now. Then look up the record: Khalil Alouane. Then send me a message. Else, message me anyway." width="100%"></a>
+
+**Run step 3:** [send me an email](mailto:khalilalouanekp@gmail.com) or [write to me on LinkedIn](https://www.linkedin.com/in/khalilalouane)
+
 ## Equipment Hub
 
 Someone needs a laptop. They ask, they get it, they bring it back, and nobody has to chase it in a spreadsheet. I built this scoped application on my own instance, from an empty page to version 1.0.1.
@@ -56,22 +62,7 @@ A ServiceNow Certified Technical Architect commented on my LinkedIn post about i
 
 I also build things out of curiosity: **[an AI that watches football training videos](https://github.com/khalilaln1/Football-Ai-Analysis)**, **[a bot that lets you talk to your database](https://github.com/khalilaln1/querigram)** and **[a travel planner API](https://github.com/khalilaln1/Ai-Agent-Traveling-Planner)**.
 
-## Looking for someone like me?
-
-```javascript
-var dev = new GlideRecord('developer');
-dev.addQuery('certifications', 'CSA, CAD');
-dev.addQuery('languages', 'English, French, Arabic');
-dev.addQuery('tests_before_delivery', true);
-dev.addQuery('state', 'available');
-dev.query();
-
-if (dev.next()) {
-    gs.info(dev.getValue('name')); // Khalil Alouane
-}
-```
-
-One record found. Give me twenty minutes and I'll show you Equipment Hub live: **[khalilalouanekp@gmail.com](mailto:khalilalouanekp@gmail.com)**
+Want to see it for yourself? Give me twenty minutes and I'll show you Equipment Hub live: **[khalilalouanekp@gmail.com](mailto:khalilalouanekp@gmail.com)**
 
 <details>
 <summary><b>En français</b></summary>
