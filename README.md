@@ -1,6 +1,6 @@
 <a href="mailto:khalilalouanekp@gmail.com"><img src="banner.svg" alt="Developer record: Khalil Alouane, ServiceNow Developer, CSA and CAD certified, Marrakech, available now, remote or on site" width="100%"></a>
 
-**[LinkedIn](https://www.linkedin.com/in/khalilalouane)** | **[Email me](mailto:khalilalouanekp@gmail.com)** | **[See my app](https://github.com/khalilaln1/equipment-hub)** | **[Try it free](https://onlyflows.tech/content/ai-equipment-assistant-gemini-in-a-scoped-app)**
+**[LinkedIn](https://www.linkedin.com/in/khalilalouane)** | **[Email me](mailto:khalilalouanekp@gmail.com)** | **[What Changed?](https://github.com/khalilaln1/what-changed)** | **[Equipment Hub](https://github.com/khalilaln1/equipment-hub)** | **[Try it free](https://onlyflows.tech/content/ai-equipment-assistant-gemini-in-a-scoped-app)**
 
 ## The human behind the record
 
@@ -15,6 +15,18 @@ Now I'm looking for a team that needs someone to listen to a problem, build the 
 <a href="mailto:khalilalouanekp@gmail.com"><img src="hire.svg" alt="A flow in the style of Flow Designer. Trigger: you are looking for someone. If certified CSA and CAD, and builds apps, flows and REST APIs, and tests before delivery, and speaks English and French, and is available now. Then look up the record: Khalil Alouane. Then send me a message. Else, message me anyway." width="100%"></a>
 
 **Run step 3:** [send me an email](mailto:khalilalouanekp@gmail.com) or [write to me on LinkedIn](https://www.linkedin.com/in/khalilalouane)
+
+## What Changed?
+
+A website goes down, and every support team asks the same question: what changed? My newest application answers it in one click. It follows the dependencies in the CMDB, ranks the recent changes, and explains each suspect in plain words.
+
+<a href="https://github.com/khalilaln1/what-changed"><img src="what-changed.svg" alt="What Changed? The website is down. The app follows what it depends on and finds the main suspect: an urgent security patch on the database, two systems away, score 80 out of 100." width="100%"></a>
+
+- **It finds what people miss.** In the demo, the guilty change is two systems away from the broken website.
+- **One outage, one incident.** A monitoring tool calls the REST API, and repeated alarms never open a second ticket.
+- **A person decides.** Then a flow opens the problem, and employees follow the outage on a live portal page.
+
+**[Open the What Changed? repository](https://github.com/khalilaln1/what-changed)**: the whole case, minute by minute, with real screenshots.
 
 ## Equipment Hub
 
@@ -44,6 +56,7 @@ A ServiceNow Certified Technical Architect commented on my LinkedIn post about i
 
 | When | What happened |
 |---|---|
+| **Dec&nbsp;2026** | Published **What Changed?**, my second ServiceNow application |
 | **Dec&nbsp;2026** | Passed the **Certified Application Developer (CAD)** |
 | **Oct&nbsp;2026** | Started Equipment Hub |
 | **2026** | Passed the **Certified System Administrator (CSA)**, plus the Flow Designer and IntegrationHub micro-certifications |
@@ -64,7 +77,7 @@ A ServiceNow Certified Technical Architect commented on my LinkedIn post about i
 
 I also build things out of curiosity: **[an AI that watches football training videos](https://github.com/khalilaln1/Football-Ai-Analysis)**, **[a bot that lets you talk to your database](https://github.com/khalilaln1/querigram)** and **[a travel planner API](https://github.com/khalilaln1/Ai-Agent-Traveling-Planner)**.
 
-Want to see it for yourself? Give me twenty minutes and I'll show you Equipment Hub live: **[khalilalouanekp@gmail.com](mailto:khalilalouanekp@gmail.com)**
+Want to see it for yourself? Give me twenty minutes and I'll show you both applications live: **[khalilalouanekp@gmail.com](mailto:khalilalouanekp@gmail.com)**
 
 <details>
 <summary><b>En français</b></summary>
@@ -72,8 +85,8 @@ Want to see it for yourself? Give me twenty minutes and I'll show you Equipment 
 
 Je suis Khalil, ingénieur informatique à Marrakech et développeur ServiceNow certifié **CSA** et **CAD**.
 
-J'ai créé Equipment Hub, une application qui gère le matériel d'une entreprise, de la demande au retour : règles métier, droits d'accès, flows, API REST et assistant IA. Avant, j'ai participé à un système RH qui calcule la paie de 70 personnes. J'y ai appris à tester avant de livrer.
+J'ai créé Equipment Hub, une application qui gère le matériel d'une entreprise, de la demande au retour : règles métier, droits d'accès, flows, API REST et assistant IA. J'ai aussi créé What Changed?, qui retrouve le changement à l'origine d'une panne grâce à la CMDB et explique pourquoi. Avant, j'ai participé à un système RH qui calcule la paie de 70 personnes. J'y ai appris à tester avant de livrer.
 
-Je suis disponible immédiatement, à distance ou sur site. **[Écrivez-moi](mailto:khalilalouanekp@gmail.com)**, je vous montre l'application en vingt minutes.
+Je suis disponible immédiatement, à distance ou sur site. **[Écrivez-moi](mailto:khalilalouanekp@gmail.com)**, je vous montre les deux applications en vingt minutes.
 
 </details>
